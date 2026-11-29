@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.vacationtracker/mcp",
+  "description": "Check who's off, book and approve time off, and manage leave settings from your AI assistant.",
+  "version": "1.0.0",
+  "websiteUrl": "https://vacationtracker.io/integrations/mcp/",
+  "repository": {
+    "url": "https://github.com/vacationtracker/mcp-server",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.vacationtracker.io"
+    }
+  ]
+}
