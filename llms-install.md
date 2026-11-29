@@ -53,6 +53,26 @@ claude mcp add --transport http vacationtracker https://mcp.vacationtracker.io
 }
 ```
 
+**GitHub Copilot in VS Code** — `.vscode/mcp.json`:
+
+```json
+{
+  "servers": {
+    "vacationtracker": {
+      "type": "http",
+      "url": "https://mcp.vacationtracker.io"
+    }
+  }
+}
+```
+
+**Codex:**
+
+```sh
+codex mcp add vacationtracker --url https://mcp.vacationtracker.io
+codex mcp login vacationtracker
+```
+
 After registering, trigger any tool (e.g. `get_workspace_info`) to start the OAuth sign-in. Clients that can't register themselves can use a client ID and secret created in Vacation Tracker under **Integrations → MCP**.
 
 Full docs: https://vacationtracker.io/developers/mcp/
